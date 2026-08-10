@@ -1,0 +1,116 @@
+:root {
+  --ink: #152238;
+  --navy: #1b3a5f;
+  --paper: #f4f7fb;
+  --card: #ffffff;
+  --line: #d5deea;
+  --accent: #c45c26;
+  --muted: #5b6b7c;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(ellipse 80% 50% at 10% -10%, #d9e7f7 0%, transparent 55%),
+    radial-gradient(ellipse 70% 45% at 100% 0%, #f3e0d4 0%, transparent 50%),
+    linear-gradient(180deg, #eef3f8 0%, var(--paper) 45%, #e8eef5 100%);
+}
+
+.shell {
+  width: min(720px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 3.5rem 0 4rem;
+}
+
+.hero h1 {
+  margin: 0.35rem 0 0.75rem;
+  font-size: clamp(1.8rem, 4vw, 2.4rem);
+  letter-spacing: -0.02em;
+  color: var(--navy);
+}
+
+.eyebrow {
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.lede {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.55;
+  max-width: 40rem;
+}
+
+.panel {
+  margin-top: 1.75rem;
+  padding: 1.5rem;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(21, 34, 56, 0.06);
+  display: grid;
+  gap: 1rem;
+}
+
+label {
+  display: grid;
+  gap: 0.4rem;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--navy);
+}
+
+input[type="text"],
+input[type="file"] {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 0.75rem 0.85rem;
+  font: inherit;
+  font-weight: 400;
+  background: #fbfcfe;
+}
+
+input[type="text"]:focus {
+  outline: 2px solid #9bb8d9;
+  border-color: #9bb8d9;
+}
+
+button {
+  appearance: none;
+  border: 0;
+  border-radius: 10px;
+  padding: 0.9rem 1.1rem;
+  font: inherit;
+  font-weight: 700;
+  color: white;
+  background: linear-gradient(135deg, var(--navy), #2e5a88);
+  cursor: pointer;
+}
+
+button:hover { filter: brightness(1.05); }
+
+.hint {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.alert {
+  margin-top: 1.25rem;
+  padding: 0.85rem 1rem;
+  border-radius: 10px;
+  background: #fdecea;
+  color: #8a1f11;
+  border: 1px solid #f3c0b8;
+}
